@@ -1,1 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13 - SQL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+
+    <h1>Assignment 13: SQL Database Activities</h1>
+
+    <h2>Single-Table SELECT Statements</h2>
+
+    <p>
+        The following SQL statements are used to retrieve information
+        from the Customers table.
+    </p>
+
+    <ul>
+        <li>Select all customers:
+            <pre><code>SELECT * FROM CUSTOMERS;</code></pre>
+        </li>
+
+        <li>Select customer ID and customer name:
+            <pre><code>SELECT CustomerID, CustomerName
+FROM Customers;</code></pre>
+        </li>
+
+        <li>Select customers from the United Kingdom:
+            <pre><code>SELECT CustomerName, Address, City, PostalCode
+FROM Customers
+WHERE Country = 'UK';</code></pre>
+        </li>
+
+        <li>Sort customers alphabetically by contact name:
+            <pre><code>SELECT ContactName, CustomerName
+FROM Customers
+ORDER BY ContactName;</code></pre>
+        </li>
+
+        <li>Count the total number of customers:
+            <pre><code>SELECT COUNT(*)
+FROM Customers;</code></pre>
+        </li>
+
+        <li>Count customers from each country:
+            <pre><code>SELECT Country, COUNT(*)
+FROM Customers
+GROUP BY Country;</code></pre>
+        </li>
+
+        <li>Count customers by country and sort by count:
+            <pre><code>SELECT Country, COUNT(*) AS CustomerCount
+FROM Customers
+GROUP BY Country
+ORDER BY CustomerCount DESC, Country ASC;</code></pre>
+        </li>
+
+        <li>Show countries with more than 10 customers:
+            <pre><code>SELECT Country, COUNT(*) AS CustomerCount
+FROM Customers
+GROUP BY Country
+HAVING COUNT(*) > 10
+ORDER BY CustomerCount DESC, Country ASC;</code></pre>
+        </li>
+    </ul>
+
+    <h2>INSERT, UPDATE, and DELETE Statements</h2>
+
+    <p>
+        The following statements show how to add new information,
+        update existing information, and delete records from a database.
+    </p>
+
+    <ul>
+        <li>Add a new shipper:
+            <pre><code>INSERT INTO Shippers (ShipperID, ShipperName, Phone)
+VALUES (4, 'On Time Delivery', '(503) 555 0123');</code></pre>
+        </li>
+
+        <li>Increase all product prices by 1:
+            <pre><code>UPDATE Products
+SET Price = Price + 1;</code></pre>
+        </li>
+
+        <li>Reduce all product prices by 1:
+            <pre><code>UPDATE Products
+SET Price = Price - 1;</code></pre>
+        </li>
+
+        <li>Change the shipper's name:
+            <pre><code>UPDATE Shippers
+SET ShipperName = 'On-Time Delivery'
+WHERE ShipperID = 4;</code></pre>
+        </li>
+
+        <li>Delete the new shipper:
+            <pre><code>DELETE FROM Shippers
+WHERE ShipperID = 4;</code></pre>
+        </li>
+    </ul>
+
+    <h2>What I Learned</h2>
+
+    <p>
+        In this assignment, I learned more about how SQL is used to work
+        with information stored in databases. I practiced using SELECT
+        statements to find specific information, organize results, and
+        count records in different ways. I also learned how INSERT,
+        UPDATE, and DELETE statements can be used to add new information,
+        make changes, and remove records from a database. I can see how
+        these commands would be useful in a real workplace, especially
+        for businesses that need to keep track of customers, products,
+        and other important information. As I continue learning about
+        business and technology, I think understanding how databases
+        work will be helpful in many different situations.
+    </p>
+
+</body>
+</html>
