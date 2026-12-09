@@ -1,1 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+
+    <h1 id="myHeading"></h1>
+
+    <p id="currentDate"></p>
+
+    <h2>Canvas Example 1</h2>
+    <canvas id="myCanvas1" width="300" height="150">
+        Your browser does not support canvas.
+    </canvas>
+
+    <h2>Canvas Example 2</h2>
+    <canvas id="myCanvas2" width="300" height="150">
+        Your browser does not support canvas.
+    </canvas>
+
+    <h2>What I Learned</h2>
+    <p>
+        In this assignment, I learned more about how JavaScript works with
+        HTML to make a webpage more interactive. I practiced using
+        JavaScript to display my name in a heading and show the current
+        date and time on the page. I also learned how to use canvas to
+        create simple shapes and drawings directly on a webpage. Before
+        this assignment, I didn't really understand how JavaScript could
+        change what someone sees on a website, but now I have a better
+        idea of how it works. I can use what I learned in the future to
+        add useful features to websites, display information automatically,
+        and make pages more interesting for people visiting them.
+    </p>
+
+    <script>
+        // Display my name in the heading
+        document.getElementById("myHeading").innerHTML = "Daniella Desario";
+
+        // Display the current date and time
+        document.getElementById("currentDate").innerHTML = new Date();
+
+        // Draw on the first canvas
+        var canvas1 = document.getElementById("myCanvas1");
+        var context1 = canvas1.getContext("2d");
+        context1.fillStyle = "lightblue";
+        context1.fillRect(20, 20, 120, 80);
+        context1.fillStyle = "black";
+        context1.font = "16px Arial";
+        context1.fillText("My First Canvas", 150, 65);
+
+        // Draw on the second canvas
+        var canvas2 = document.getElementById("myCanvas2");
+        var context2 = canvas2.getContext("2d");
+        context2.beginPath();
+        context2.arc(150, 75, 45, 0, 2 * Math.PI);
+        context2.fillStyle = "lightgreen";
+        context2.fill();
+        context2.font = "16px Arial";
+        context2.fillStyle = "black";
+        context2.fillText("Canvas 2", 115, 80);
+    </script>
+
+</body>
+</html>
