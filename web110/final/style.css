@@ -1,6 +1,7 @@
 /* GOOGLE FONTS */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap');
 
+
 /* GENERAL WEBSITE STYLE */
 body {
     background-color: #f4f1eb;
@@ -8,6 +9,7 @@ body {
     color: #172b40;
     margin: 0;
 }
+
 
 /* WEBSITE HEADER */
 header {
@@ -18,6 +20,7 @@ header {
     justify-content: space-between;
     align-items: center;
 }
+
 
 /* WEBSITE LOGO */
 .logo h1 {
@@ -37,6 +40,7 @@ header {
     margin: 5px 0 0;
 }
 
+
 /* NAVIGATION MENU */
 nav a {
     color: white;
@@ -47,11 +51,13 @@ nav a {
     letter-spacing: 1px;
 }
 
+
 /* MAIN CONTENT */
 main {
     margin: 0;
     background-color: white;
 }
+
 
 /* HOMEPAGE HERO SECTION */
 .hero {
@@ -68,6 +74,7 @@ main {
     display: flex;
     align-items: center;
 }
+
 
 /* HERO TEXT */
 .hero-text {
@@ -92,6 +99,7 @@ main {
     max-width: 350px;
 }
 
+
 /* BUTTONS */
 .button {
     display: inline-block;
@@ -104,6 +112,7 @@ main {
     letter-spacing: 2px;
     margin-top: 10px;
 }
+
 
 /* PROPERTY SECTION */
 .property-section {
@@ -119,6 +128,7 @@ main {
     color: #10243a;
     margin-bottom: 20px;
 }
+
 
 /* PROPERTY CARDS */
 .property-cards {
@@ -155,6 +165,7 @@ main {
     padding: 0 10px;
 }
 
+
 /* DISCOVER SECTION */
 .discover-section {
     background-color: #f1ede4;
@@ -175,6 +186,7 @@ main {
     font-size: 11px;
 }
 
+
 /* OTHER PAGE HEADINGS */
 .page-heading {
     background-color: #f1ede4;
@@ -193,6 +205,7 @@ main {
     font-size: 13px;
     line-height: 1.7;
 }
+
 
 /* ABOUT ME SECTION */
 .about-section {
@@ -225,6 +238,7 @@ main {
     color: #333333;
 }
 
+
 /* CLASS TAKEAWAYS */
 .takeaways-section {
     background-color: #f1ede4;
@@ -250,6 +264,7 @@ main {
     color: #333333;
 }
 
+
 /* FOOTER */
 footer {
     background-color: #10243a;
@@ -264,9 +279,53 @@ footer p {
     font-size: 9px;
     letter-spacing: 3px;
 }
-/* BIGGER PROPERTY PAGE IMAGES */
-.properties-page .property-card img {
+
+
+/* BIGGER IMAGES ON PROPERTIES PAGE */
+body.properties-page .property-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+body.properties-page .property-card {
+    width: 33.33%;
+}
+
+body.properties-page .property-card img {
+    display: block;
     width: 100%;
-    height: 230px;
+    height: 300px;
     object-fit: cover;
+}
+
+
+/* MOBILE SCREEN ADJUSTMENTS */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .property-cards {
+        flex-direction: column;
+    }
+
+    .property-card {
+        width: 100%;
+    }
+
+    body.properties-page .property-card {
+        width: 100%;
+    }
+
+    .about-section {
+        flex-direction: column;
+    }
+
 }
