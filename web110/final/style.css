@@ -264,3 +264,9 @@ footer p {
     font-size: 9px;
     letter-spacing: 3px;
 }
+/* BIGGER PROPERTY PAGE IMAGES */
+.properties-page .property-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
