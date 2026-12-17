@@ -1,299 +1,164 @@
-/* GOOGLE FONTS */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
+/* GENERAL STYLING */
 
-/* GENERAL WEBSITE STYLE */
-body {
-    background-color: #f4f1eb;
-    font-family: 'Montserrat', sans-serif;
-    color: #172b40;
-    margin: 0;
+* {
+    box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f1eb;
+    color: #10243a;
+    font-family: 'Montserrat', sans-serif;
+}
 
-/* WEBSITE HEADER */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* HEADER */
+
 header {
     background-color: #10243a;
     color: white;
-    padding: 15px 9%;
+    padding: 20px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-
-/* WEBSITE LOGO */
 .logo h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    font-weight: normal;
-    letter-spacing: 1px;
+    font-size: 25px;
+    letter-spacing: 3px;
     margin: 0;
 }
 
 .logo p {
-    color: white;
     font-size: 9px;
-    letter-spacing: 4px;
-    border-top: 1px solid #c9ad7b;
-    padding-top: 8px;
+    letter-spacing: 3px;
     margin: 5px 0 0;
 }
 
-
-/* NAVIGATION MENU */
 nav a {
     color: white;
     text-decoration: none;
     margin-left: 30px;
-    font-family: 'Montserrat', sans-serif;
     font-size: 12px;
     letter-spacing: 1px;
 }
 
-
-/* MAIN CONTENT */
-main {
-    margin: 0;
-    background-color: white;
+nav a:hover {
+    color: #c6a66b;
 }
 
+/* HOMEPAGE HERO */
 
-/* HOMEPAGE HERO SECTION */
 .hero {
-    background-image:
-        linear-gradient(to right,
-        rgba(244, 241, 235, 0.98),
-        rgba(244, 241, 235, 0.85),
-        rgba(244, 241, 235, 0)),
-        url("building.jpg");
-
+    height: 400px;
+    background-image: linear-gradient(
+        to right,
+        rgba(16, 36, 58, 0.85),
+        rgba(16, 36, 58, 0.15)
+    ), url("building.jpg");
     background-size: cover;
     background-position: center;
-    height: 280px;
     display: flex;
     align-items: center;
+    padding: 0 9%;
 }
 
-
-/* HERO TEXT */
 .hero-text {
-    width: 430px;
-    padding-left: 8%;
+    color: white;
+    max-width: 600px;
 }
 
 .hero-text h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 36px;
-    font-weight: 600;
-    line-height: 1.15;
-    color: #10243a;
-    margin-bottom: 15px;
+    font-size: 42px;
+    line-height: 1.2;
+    letter-spacing: 2px;
 }
 
 .hero-text p {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
-    line-height: 1.7;
-    color: #333333;
-    max-width: 350px;
+    font-size: 14px;
 }
 
-
-/* BUTTONS */
 .button {
     display: inline-block;
-    background-color: #10243a;
+    background-color: #b49a6a;
     color: white;
-    padding: 13px 23px;
+    padding: 13px 25px;
+    margin-top: 15px;
     text-decoration: none;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin-top: 10px;
+    font-size: 11px;
+    letter-spacing: 1px;
 }
 
+/* GENERAL PROPERTY SECTIONS */
 
-/* PROPERTY SECTION - HOMEPAGE */
 .property-section {
-    background-color: white;
-    padding: 20px 7% 30px;
-    text-align: center;
+    padding: 50px 8%;
 }
 
-.property-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    font-weight: 500;
-    color: #10243a;
-    margin-bottom: 20px;
-}
-
-
-/* PROPERTY CARDS - HOMEPAGE */
 .property-cards {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
+    gap: 25px;
 }
 
 .property-card {
-    width: 33%;
     background-color: #f1ede4;
-    padding-bottom: 12px;
+    width: 32%;
+    text-align: center;
 }
 
 .property-card img {
     width: 100%;
-    height: 125px;
+    height: 160px;
     object-fit: cover;
 }
 
-.property-card h3 {
-    color: #172b40;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 2px;
-}
+/* PROPERTIES PAGE INTRODUCTION */
 
-.property-card p {
-    color: #333333;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 10px;
-    line-height: 1.5;
-    padding: 0 10px;
-}
-
-
-/* DISCOVER SECTION */
-.discover-section {
-    background-color: #f1ede4;
-    text-align: center;
-    padding: 25px 20px;
-}
-
-.discover-section h2 {
-    font-family: 'Playfair Display', serif;
-    color: #10243a;
-    font-size: 25px;
-    font-weight: 500;
-}
-
-.discover-section p {
-    color: #333333;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
-}
-
-
-/* OTHER PAGE HEADINGS */
 .page-heading {
-    background-color: #f1ede4;
     text-align: center;
-    padding: 35px 10%;
+    padding: 65px 8%;
+    background-color: #f1ede4;
 }
 
 .page-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 28px;
-    font-weight: 500;
-    color: #10243a;
+    font-size: 34px;
+    margin-bottom: 20px;
 }
 
 .page-heading p {
-    font-size: 13px;
-    line-height: 1.7;
+    font-size: 15px;
+    max-width: 900px;
+    margin: auto;
 }
 
-
-/* ABOUT ME SECTION */
-.about-section {
-    display: flex;
-    align-items: flex-start;
-    gap: 35px;
-    padding: 40px 9%;
-}
-
-.about-section img {
-    width: 180px;
-    height: 220px;
-    object-fit: cover;
-}
-
-.about-text {
-    flex: 1;
-}
-
-.about-text h2 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 500;
-    color: #10243a;
-}
-
-.about-text p {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
-    line-height: 1.8;
-    color: #333333;
-}
-
-
-/* CLASS TAKEAWAYS */
-.takeaways-section {
-    background-color: #f1ede4;
-    padding: 35px 9%;
-}
-
-.takeaways-section h2 {
-    font-family: 'Playfair Display', serif;
-    color: #10243a;
-    font-weight: 500;
-}
-
-.takeaways-section h3 {
-    font-family: 'Montserrat', sans-serif;
-    color: #10243a;
-    font-size: 14px;
-}
-
-.takeaways-section p {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
-    line-height: 1.7;
-    color: #333333;
-}
-
-
-/* FOOTER */
-footer {
-    background-color: #10243a;
-    color: white;
-    text-align: center;
-    padding: 12px;
-}
-
-footer p {
-    color: white;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 9px;
-    letter-spacing: 3px;
-}
-
-
-/* PROPERTIES PAGE - VERTICAL LAYOUT */
+/* PROPERTIES PAGE - THREE EVEN COLUMNS */
 
 .properties-page .property-section {
-    padding: 40px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+    padding: 45px 6%;
+    width: 100%;
 }
 
 .properties-page .property-card {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    margin-bottom: 35px;
-    padding: 25px;
-    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 0;
     background-color: #f1ede4;
     text-align: left;
 }
@@ -301,12 +166,12 @@ footer p {
 .properties-page .property-card img {
     display: block;
     width: 100%;
-    height: 350px;
+    height: 250px;
     object-fit: cover;
 }
 
 .properties-page .property-info {
-    width: 100%;
+    padding: 20px;
 }
 
 .properties-page .property-label {
@@ -318,21 +183,18 @@ footer p {
 
 .properties-page .property-info h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 24px;
+    font-size: 21px;
     color: #10243a;
     margin: 10px 0 15px;
 }
 
 .properties-page .property-info p {
-    font-family: 'Montserrat', sans-serif;
     font-size: 12px;
     line-height: 1.8;
     color: #333333;
-    padding: 0;
 }
 
 .properties-page .property-info h4 {
-    font-family: 'Montserrat', sans-serif;
     font-size: 12px;
     color: #10243a;
     letter-spacing: 1px;
@@ -344,25 +206,105 @@ footer p {
 }
 
 .properties-page .property-info li {
-    font-family: 'Montserrat', sans-serif;
     font-size: 11px;
     line-height: 1.8;
     color: #333333;
-    margin-bottom: 5px;
+    margin-bottom: 7px;
 }
 
+/* FINAL DISCOVER SECTION */
 
-/* MOBILE SCREEN ADJUSTMENTS */
+.discover-section {
+    text-align: center;
+    padding: 55px 10%;
+    background-color: #f1ede4;
+}
 
-@media (max-width: 700px) {
+.discover-section h2 {
+    font-size: 25px;
+}
+
+.discover-section p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 13px;
+}
+
+/* ABOUT PAGE */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding: 50px 9%;
+}
+
+.about-section img {
+    width: 35%;
+    max-width: 350px;
+    height: auto;
+    object-fit: cover;
+}
+
+.about-section div {
+    flex: 1;
+}
+
+.about-section h2 {
+    font-size: 28px;
+}
+
+.about-section p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.takeaways-section {
+    background-color: #f1ede4;
+    padding: 45px 9%;
+}
+
+.takeaways-section h2 {
+    font-size: 25px;
+}
+
+.takeaways-section p,
+.takeaways-section li {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #10243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
 
     header {
         flex-direction: column;
         gap: 15px;
+        text-align: center;
     }
 
     nav a {
-        margin: 0 8px;
+        margin: 0 10px;
+    }
+
+    .hero {
+        height: 320px;
+    }
+
+    .hero-text h2 {
+        font-size: 30px;
     }
 
     .property-cards {
@@ -373,8 +315,9 @@ footer p {
         width: 100%;
     }
 
-    .about-section {
+    .properties-page .property-section {
         flex-direction: column;
+        padding: 30px 6%;
     }
 
     .properties-page .property-card {
@@ -382,7 +325,15 @@ footer p {
     }
 
     .properties-page .property-card img {
-        height: 230px;
+        height: 250px;
     }
 
+    .about-section {
+        flex-direction: column;
+    }
+
+    .about-section img {
+        width: 100%;
+        max-width: 100%;
+    }
 }
