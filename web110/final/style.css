@@ -123,7 +123,7 @@ nav a:hover {
     object-fit: cover;
 }
 
-/* PROPERTIES PAGE INTRODUCTION */
+/* PAGE INTRODUCTION */
 
 .page-heading {
     text-align: center;
@@ -142,21 +142,20 @@ nav a:hover {
     margin: auto;
 }
 
-/* PROPERTIES PAGE - THREE EVEN COLUMNS */
+/* PROPERTIES PAGE */
 
 .properties-page .property-section {
     display: flex;
-    justify-content: space-between;
-    align-items: stretch;
-    gap: 30px;
-    padding: 45px 6%;
+    flex-direction: column;
+    gap: 55px;
+    padding: 45px 10%;
     width: 100%;
 }
 
 .properties-page .property-card {
-    flex: 1;
-    min-width: 0;
-    width: auto;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
     margin: 0;
     padding: 0;
     background-color: #f1ede4;
@@ -165,54 +164,58 @@ nav a:hover {
 
 .properties-page .property-card img {
     display: block;
-    width: 100%;
-    height: 250px;
+    width: 85%;
+    height: 350px;
+    margin: 0 auto;
     object-fit: cover;
+    object-position: center;
 }
 
 .properties-page .property-info {
-    padding: 20px;
+    width: 100%;
+    padding: 25px 35px;
 }
 
 .properties-page .property-label {
     color: #9b8052;
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 2px;
     font-weight: 600;
 }
 
 .properties-page .property-info h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 21px;
+    font-size: 26px;
     color: #10243a;
-    margin: 10px 0 15px;
+    margin: 12px 0 18px;
 }
 
 .properties-page .property-info p {
-    font-size: 12px;
-    line-height: 1.8;
+    font-size: 13px;
+    line-height: 1.9;
     color: #333333;
+    max-width: 1000px;
 }
 
 .properties-page .property-info h4 {
     font-size: 12px;
     color: #10243a;
     letter-spacing: 1px;
-    margin-top: 20px;
+    margin-top: 22px;
 }
 
 .properties-page .property-info ul {
-    padding-left: 18px;
+    padding-left: 20px;
 }
 
 .properties-page .property-info li {
-    font-size: 11px;
-    line-height: 1.8;
+    font-size: 12px;
+    line-height: 1.9;
     color: #333333;
-    margin-bottom: 7px;
+    margin-bottom: 6px;
 }
 
-/* FINAL DISCOVER SECTION */
+/* DISCOVER SECTION */
 
 .discover-section {
     text-align: center;
@@ -316,16 +319,17 @@ footer {
     }
 
     .properties-page .property-section {
-        flex-direction: column;
-        padding: 30px 6%;
-    }
-
-    .properties-page .property-card {
-        width: 100%;
+        padding: 30px 5%;
+        gap: 35px;
     }
 
     .properties-page .property-card img {
-        height: 250px;
+        width: 100%;
+        height: 260px;
+    }
+
+    .properties-page .property-info {
+        padding: 22px;
     }
 
     .about-section {
