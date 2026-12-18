@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What I Learned | CRE Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <h1>CRE CONNECT</h1>
+            <p>COMMERCIAL REAL ESTATE</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="about.html">About Me</a>
+            <a href="learning.html">What I Learned</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="page-heading">
+
+            <h2>WHAT I LEARNED</h2>
+
+            <p>
+                A closer look at the topics we covered throughout
+                WEB 110, what I found interesting, and how I was
+                able to apply some of these skills to my final project.
+            </p>
+
+        </section>
+
+
+        <!-- WEB BROWSERS AND SEARCH ENGINES -->
+
+        <section class="takeaways-section">
+
+            <h2>WEB BROWSERS AND SEARCH ENGINES</h2>
+
+            <p>
+                We started the semester by learning about web browsers
+                and search engines. These are two things I use almost
+                every day, but I never really thought about the
+                difference between them. I learned that a web browser
+                is the application we use to access websites, while
+                a search engine helps us find information and websites
+                based on what we are looking for. For example, Google
+                Chrome is a browser, while Google Search is a search
+                engine.
+            </p>
+
+            <p>
+                I also learned how search engines help organize
+                the enormous amount of information available online.
+                When we search for something, we are presented with
+                results based on our search terms and other factors.
+                It made me realize how much information is available
+                to us in just a few seconds and how important it is
+                to know how to search for reliable information.
+            </p>
+
+        </section>
+
+
+        <!-- EMAIL, SOCIAL MEDIA AND COMMUNICATION -->
+
+        <section class="takeaways-section">
+
+            <h2>EMAIL, SOCIAL MEDIA AND COMMUNICATION</h2>
+
+            <p>
+                Another group of topics we covered included email,
+                social media, and online communication. These are
+                such a normal part of everyday life that it is easy
+                to overlook how important they have become. Email
+                is used for everything from school assignments and
+                work communication to receiving important information.
+                I learned more about how it is used as a professional
+                communication tool and why it is important to be
+                clear and appropriate when sending messages.
+            </p>
+
+            <p>
+                Social media was another interesting topic because
+                it has changed the way people communicate, share
+                information, and present themselves online. Businesses
+                also use social media to reach customers, promote
+                their services, and build their online presence.
+                It showed me that the internet is not just for
+                finding information. It is also a major part of
+                how people and businesses connect with one another.
+            </p>
+
+        </section>
+
+
+        <!-- NETWORKING -->
+
+        <section class="takeaways-section">
+
+            <h2>NETWORKING</h2>
+
+            <p>
+                We also learned about networking and how computers
+                and other devices connect to share information.
+                Before this class, I didn't really think about
+                what happens when I connect to Wi-Fi, visit a
+                website, or send something online. There are
+                different devices and networks working together
+                to make that communication possible.
+            </p>
+
+            <p>
+                I also found the idea of professional networking
+                interesting. The internet makes it much easier
+                to connect with people, businesses, and professional
+                communities. Platforms like LinkedIn allow people
+                to share their experience, make connections, and
+                learn about career opportunities. It made me
+                think about how important having a professional
+                online presence can be.
+            </p>
+
+        </section>
+
+
+        <!-- ONLINE SECURITY -->
+
+        <section class="takeaways-section">
+
+            <h2>ONLINE SECURITY</h2>
+
+            <p>
+                Online security was another important topic because
+                so much of our personal information is stored
+                and shared online. We learned about the importance
+                of protecting information and being aware of
+                potential risks when using the internet. Something
+                as simple as clicking on an unfamiliar link or
+                opening a suspicious email can create problems.
+            </p>
+
+            <p>
+                I think this is especially relevant because most
+                people have multiple online accounts for school,
+                work, shopping, banking, and social media. Using
+                strong passwords, being careful about what
+                information we share, and recognizing suspicious
+                messages are all important habits. It reminded
+                me that being comfortable using the internet
+                also means knowing how to use it safely.
+            </p>
+
+        </section>
+
+
+        <!-- HTML -->
+
+        <section class="takeaways-section">
+
+            <h2>HTML: BUILDING A WEBPAGE</h2>
+
+            <p>
+                HTML was one of the most important topics for
+                my final project because it is what I used to
+                build the actual pages of CRE Connect. HTML stands
+                for HyperText Markup Language. It uses different
+                elements, or tags, to organize the information
+                on a webpage. These include headings, paragraphs,
+                images, links, lists, and sections.
+            </p>
+
+            <p>
+                I learned that a webpage is made up of different
+                parts that each have a purpose. For example,
+                the header usually contains the website name
+                and navigation, the main section contains the
+                actual page content, and the footer provides
+                additional information. Organizing everything
+                this way made it easier to build my three
+                separate pages and keep them structured.
+            </p>
+
+            <p>
+                I also learned how important links are when
+                creating a website. By using navigation links,
+                visitors can move between different pages
+                without having to return to the homepage every
+                time. Working with HTML helped me understand
+                how the content and structure of a website
+                are created before adding any design.
+            </p>
+
+        </section>
+
+
+        <!-- CSS -->
+
+        <section class="takeaways-section">
+
+            <h2>CSS: DESIGNING A WEBPAGE</h2>
+
+            <p>
+                After learning about HTML, we moved into CSS,
+                which stands for Cascading Style Sheets. While
+                HTML creates the structure of a webpage, CSS
+                controls how it looks. This includes colors,
+                fonts, backgrounds, spacing, borders, and
+                the placement of different elements.
+            </p>
+
+            <p>
+                CSS was especially important when creating
+                CRE Connect because it allowed me to turn
+                the basic HTML pages into a website with
+                a consistent design. I was able to choose
+                my own color scheme, change the fonts,
+                adjust the sizes of pictures, and organize
+                different sections. I also learned how to
+                use one stylesheet for multiple pages,
+                which made it easier to keep the same
+                overall appearance throughout the website.
+            </p>
+
+            <p>
+                One thing I found interesting was learning
+                about Flexbox. It is a CSS layout tool that
+                helps arrange items on a webpage. I used it
+                to position the logo and navigation in my
+                header and to organize the property sections.
+                It took some practice to understand, but
+                it gave me much more control over how
+                everything was arranged.
+            </p>
+
+        </section>
+
+
+        <!-- GRAPHICS AND MULTIMEDIA -->
+
+        <section class="takeaways-section">
+
+            <h2>GRAPHICS AND MULTIMEDIA</h2>
+
+            <p>
+                Graphics and multimedia were also important
+                topics because websites are not just made
+                up of text. Pictures, graphics, videos,
+                and other visual elements help make websites
+                more interesting and can make information
+                easier to understand. The way these elements
+                are used can also change the overall feeling
+                of a website.
+            </p>
+
+            <p>
+                I was able to apply this when choosing the
+                images for CRE Connect. I wanted the pictures
+                to match the type of commercial property
+                being discussed, so I used different images
+                for office, retail, and industrial properties.
+                I also used a large building image on my
+                homepage. I learned that choosing an image
+                is only part of the process. You also have
+                to think about its size, placement, and how
+                it works with the rest of the design.
+            </p>
+
+            <p>
+                Fonts are another important part of a website's
+                appearance. I used Montserrat and Playfair
+                Display to give my website different styles
+                of text. I learned that small visual choices
+                can make a website feel much more organized
+                and professional.
+            </p>
+
+        </section>
+
+
+        <!-- JAVASCRIPT -->
+
+        <section class="takeaways-section">
+
+            <h2>JAVASCRIPT</h2>
+
+            <p>
+                We also covered JavaScript, which is another
+                part of creating websites. While HTML provides
+                the structure and CSS controls the appearance,
+                JavaScript can make a website interactive.
+                It allows websites to respond to what a user
+                does instead of only displaying information.
+            </p>
+
+            <p>
+                For example, JavaScript can be used for things
+                like interactive menus, image sliders, forms,
+                and buttons that respond to clicks. This was
+                interesting to learn about because it showed
+                me how websites can do more than simply display
+                text and pictures. Although my final project
+                mainly used HTML and CSS, learning about
+                JavaScript introduced me to another way
+                websites can be built.
+            </p>
+
+        </section>
+
+
+        <!-- DATABASES -->
+
+        <section class="takeaways-section">
+
+            <h2>DATABASES</h2>
+
+            <p>
+                Databases were another topic we covered
+                toward the end of the semester. A database
+                is used to store and organize information
+                so it can be accessed when needed. This
+                is important for websites and businesses
+                that work with large amounts of information.
+            </p>
+
+            <p>
+                For example, websites may use databases
+                to store customer accounts, product
+                information, orders, or other details.
+                I thought this was interesting because
+                it showed me that there is a lot happening
+                behind the scenes of a website that visitors
+                might never actually see. The information
+                has to be stored and organized somewhere
+                for the website to work properly.
+            </p>
+
+        </section>
+
+
+        <!-- KEY TAKEAWAYS -->
+
+        <section class="takeaways-section">
+
+            <h2>KEY TAKEAWAYS</h2>
+
+            <p>
+                Looking back at the semester, I think I
+                gained a much better understanding of how
+                the internet and websites work. We covered
+                everything from everyday things like email
+                and search engines to the actual process
+                of building a website. I found it interesting
+                how all of these topics connect and how
+                much goes into something that we use
+                without thinking about it every day.
+            </p>
+
+            <p>
+                What I appreciated most was getting the
+                opportunity to take what we learned and
+                actually apply it to a project. Instead
+                of only learning about HTML, CSS, and
+                website design, I got to use those skills
+                to create something of my own. It felt like
+                everything came full circle because the whole reason
+                I took this class was to learn how to build a website 
+                that I could potentially use for my future in commercial real estate, 
+                and I was able to accomplish exactly that by creating CRE Connect. 
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CRE CONNECT | WEB 110 FINAL PROJECT | 2026</p>
+    </footer>
+
+</body>
+</html>
